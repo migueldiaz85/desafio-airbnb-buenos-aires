@@ -63,7 +63,7 @@ El detalle está en [`docs/informe_inversores.md`](docs/informe_inversores.md) y
 | 7 | `07_cuanto_rinde` | ¿Rinde más que un alquiler tradicional o un bono? | `resumen_rentabilidad.csv` |
 | 8 | `08_conclusiones` | Conclusiones, riesgos y recomendaciones | — |
 
-Cada notebook explica el código línea por línea y lo que debería verse en cada resultado. Se corren **en orden**, porque cada uno usa archivos que genera el anterior.
+Cada notebook explica el código línea por línea y lo que se observa en cada resultado. Se corren **en orden**, porque cada uno usa archivos que genera el anterior.
 
 ## Datos
 
